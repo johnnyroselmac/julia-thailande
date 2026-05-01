@@ -1,0 +1,332 @@
+{
+  "brand": {
+    "name": "Julia Thaïlande",
+    "tagline": "Votre voyage sur mesure au pays du sourire",
+    "instagram": "juliathailande",
+    "tiktok": "juliathailande",
+    "whatsapp": "+33600000000"
+  },
+  "tips": {
+    "step1": [
+      { "title": "Premier voyage ?", "text": "Les primo-voyageurs dépensent en moyenne 15-20% de plus — excitation, découvertes, quelques erreurs inévitables. C'est tout à fait normal, je prends ça en compte dans l'estimation." },
+      { "title": "La Thaïlande, ça se mérite", "text": "Pas de stress si vous ne connaissez rien. C'est justement pour ça que je suis là." }
+    ],
+    "step2": [
+      { "title": "Famille en Thaïlande", "text": "Avec des enfants, certaines destinations sont bien plus adaptées que d'autres. Koh Lanta, Chiang Mai ou Hua Hin sont parfaites. Koh Phi Phi ou Pai, beaucoup moins." },
+      { "title": "Les ados adorent", "text": "Muay thaï, cours de cuisine, plongée, scooter... La Thaïlande est un terrain de jeu pour les 12-17 ans." }
+    ],
+    "step3": [
+      { "title": "Songkran — 13 au 15 avril", "text": "La fête de l'eau la plus folle d'Asie. Les hôtels se réservent 6 mois à l'avance et les prix peuvent tripler. Prévoyez tôt ou évitez cette période si vous n'aimez pas la foule." },
+      { "title": "Meilleure période", "text": "Novembre à février, c'est la haute saison — ciel bleu garanti dans tout le pays. Mars-mai commence à chauffer. Juin-octobre : saison des pluies mais tarifs réduits et peu de touristes." },
+      { "title": "Décembre/Janvier", "text": "Période très chargée notamment sur les îles. Réservez vos hébergements dès maintenant." },
+      { "title": "Astuce durée", "text": "Moins de 10 jours ? Restez sur 1-2 régions maximum. Le temps de transport mange vite vos journées." }
+    ],
+    "step4_regions": [
+      { "title": "Bangkok incontournable", "text": "Même 2 nuits suffisent pour les temples et la street food. Mais Bangkok peut aussi être une base très agréable pour rayonner." },
+      { "title": "Chiang Mai, ma ville de cœur", "text": "Temples dans la jungle, sanctuaires d'éléphants éthiques, gastronomie du Nord, montagnes et tribus. Une semaine passe en un éclair." },
+      { "title": "Les îles : attention aux trajets", "text": "Koh Samui → Krabi, c'est une journée de voyage. Je vous aide à optimiser pour ne pas perdre 2 jours en transport." }
+    ],
+    "step4_profile": [
+      { "title": "Plage ou culture ?", "text": "Beaucoup veulent les deux — c'est possible, mais ça demande un itinéraire bien pensé pour ne pas passer ses vacances dans les transports." },
+      { "title": "L'Isan, la vraie Thaïlande", "text": "La région que 95% des touristes ne connaissent pas. Temples khmers, villages authentiques, zéro tourisme de masse. Je connais des endroits incroyables là-bas." }
+    ],
+    "step5": [
+      { "title": "Mon astuce hébergement", "text": "À Bangkok et Chiang Mai, économisez sur les nuits et faites-vous plaisir sur les îles. Un boutique-hôtel à Koh Samui pour votre dernière nuit, ça se mérite !" },
+      { "title": "Guesthouses locales", "text": "Souvent bien meilleures que les hôtels chains au même prix. J'ai mes adresses partout en Thaïlande." }
+    ],
+    "step6": [
+      { "title": "Rythme", "text": "Les voyageurs surestiment souvent ce qu'ils peuvent faire. Trop d'étapes = trop de fatigue. Un itinéraire bien rythmé, c'est la clé d'un voyage réussi." },
+      { "title": "Séjour calme", "text": "La Thaïlande est parfaite pour décrocher. Massage thaï 1h pour 5-8€, yoga face à la mer, hammac sur une plage déserte... Pas besoin de courir." }
+    ],
+    "step7": [
+      { "title": "Massage thaï", "text": "1h pour 5-8€ — l'un des meilleurs rapports qualité-prix du monde. Mes clients finissent souvent par en prendre un par jour 😂" },
+      { "title": "Cours de cuisine", "text": "Marché local le matin, recettes ramenées à la maison. La nostalgie du pad thaï qu'on n'arrive jamais à reproduire à la maison." },
+      { "title": "Mon contact bateau", "text": "Un tour en bateau 'classique' à 30€/pers en groupe de 20. J'ai un contact : bateau PRIVÉ 2h pour 45€ total. C'est ça l'avantage de mes partenaires locaux." }
+    ],
+    "step8": [
+      { "title": "Nourriture non incluse", "text": "On ne calcule pas la nourriture car c'est très variable : on peut manger pour 1,50€ comme pour 50€ le plat. Prévoyez entre 15 et 40€/jour selon vos habitudes." },
+      { "title": "Budget vol", "text": "Le vol représente souvent 30-40% du budget total. C'est pour ça qu'on l'intègre dès le départ pour avoir une vision réaliste." }
+    ],
+    "step9": [
+      { "title": "Vos données", "text": "Vos coordonnées sont utilisées uniquement pour vous envoyer votre récapitulatif et vous recontacter si vous le souhaitez. Pas de spam, promis." }
+    ]
+  },
+  "destinations": [
+    {
+      "id": "bangkok",
+      "name": "Bangkok",
+      "emoji": "🏙️",
+      "region": "Centre",
+      "description": "La capitale incontournable. Temples dorés, street food légendaire, marchés flottants.",
+      "nights_suggested": [2, 3],
+      "domestic_hub": true
+    },
+    {
+      "id": "chiang_mai",
+      "name": "Chiang Mai",
+      "emoji": "🐘",
+      "region": "Nord",
+      "description": "Ma ville de cœur. Temples dans la jungle, sanctuaires d'éléphants éthiques, gastronomie du Nord.",
+      "nights_suggested": [3, 5],
+      "domestic_hub": true
+    },
+    {
+      "id": "chiang_rai",
+      "name": "Chiang Rai",
+      "emoji": "🛕",
+      "region": "Nord",
+      "description": "Le temple blanc, les tribus des montagnes. Moins touristique que Chiang Mai.",
+      "nights_suggested": [2, 3]
+    },
+    {
+      "id": "ayutthaya",
+      "name": "Ayutthaya",
+      "emoji": "🏛️",
+      "region": "Centre",
+      "description": "Ancienne capitale, temples en ruines classés UNESCO. Excursion parfaite depuis Bangkok.",
+      "nights_suggested": [1, 2]
+    },
+    {
+      "id": "koh_samui",
+      "name": "Koh Samui",
+      "emoji": "🌴",
+      "region": "Îles du Golfe",
+      "description": "L'île la plus développée du Golfe. Plages superbes, vie nocturne, bons restaurants.",
+      "nights_suggested": [3, 5],
+      "domestic_hub": true
+    },
+    {
+      "id": "koh_tao",
+      "name": "Koh Tao",
+      "emoji": "🤿",
+      "region": "Îles du Golfe",
+      "description": "La mecque de la plongée accessible. PADI Open Water en 3-4 jours pour 250-350€.",
+      "nights_suggested": [3, 5]
+    },
+    {
+      "id": "koh_phangan",
+      "name": "Koh Phangan",
+      "emoji": "🌙",
+      "region": "Îles du Golfe",
+      "description": "Full Moon Party mais aussi retraites yoga, plages sauvages et vie hippie.",
+      "nights_suggested": [3, 5]
+    },
+    {
+      "id": "phuket",
+      "name": "Phuket",
+      "emoji": "🏖️",
+      "region": "Îles d'Andaman",
+      "description": "La plus grande île. Hub pour Krabi, les Phi Phi, les Similan. Très touristique.",
+      "nights_suggested": [2, 4],
+      "domestic_hub": true
+    },
+    {
+      "id": "krabi",
+      "name": "Krabi",
+      "emoji": "🧗",
+      "region": "Îles d'Andaman",
+      "description": "Falaises calcaires, Railay Beach inaccessible en voiture, eaux turquoise.",
+      "nights_suggested": [3, 5]
+    },
+    {
+      "id": "koh_lanta",
+      "name": "Koh Lanta",
+      "emoji": "🌅",
+      "region": "Îles d'Andaman",
+      "description": "Moins touristique, parfaite pour les familles et les séjours calmes.",
+      "nights_suggested": [3, 5]
+    },
+    {
+      "id": "koh_chang",
+      "name": "Koh Chang",
+      "emoji": "🌿",
+      "region": "Îles de l'Est",
+      "description": "Forêts denses, eaux émeraude, ambiance reposante. La Thaïlande sauvage.",
+      "nights_suggested": [3, 5]
+    },
+    {
+      "id": "hua_hin",
+      "name": "Hua Hin",
+      "emoji": "👑",
+      "region": "Sud continental",
+      "description": "La station balnéaire des rois. Parfaite pour les familles, proche de Bangkok.",
+      "nights_suggested": [2, 3]
+    },
+    {
+      "id": "khao_sok",
+      "name": "Khao Sok",
+      "emoji": "🦁",
+      "region": "Sud continental",
+      "description": "Lac & jungle primaire. Nuit en floating bungalow sur le lac — expérience unique.",
+      "nights_suggested": [2, 3]
+    },
+    {
+      "id": "isan",
+      "name": "Isan (Nord-Est)",
+      "emoji": "🌾",
+      "region": "Nord-Est",
+      "description": "La Thaïlande que personne ne connaît. Temples khmers, villages authentiques, zéro tourisme.",
+      "nights_suggested": [3, 5]
+    }
+  ],
+  "travel_profiles": [
+    {
+      "id": "plage",
+      "name": "Plage & Mer",
+      "emoji": "🏖️",
+      "description": "Eaux turquoise, palmiers, farniente",
+      "suggested_destinations": ["koh_samui", "krabi", "koh_lanta", "koh_tao", "phuket"]
+    },
+    {
+      "id": "culture",
+      "name": "Culture & Temples",
+      "emoji": "🛕",
+      "description": "Histoire, spiritualité, découverte",
+      "suggested_destinations": ["bangkok", "chiang_mai", "ayutthaya", "chiang_rai", "isan"]
+    },
+    {
+      "id": "nature",
+      "name": "Nature & Aventure",
+      "emoji": "🌿",
+      "description": "Jungle, randonnée, faune sauvage",
+      "suggested_destinations": ["chiang_mai", "khao_sok", "koh_chang", "isan", "chiang_rai"]
+    },
+    {
+      "id": "fete",
+      "name": "Fête & Vie nocturne",
+      "emoji": "🎉",
+      "description": "Full Moon, bars, rencontres",
+      "suggested_destinations": ["bangkok", "koh_phangan", "phuket", "koh_samui", "koh_tao"]
+    },
+    {
+      "id": "famille",
+      "name": "Famille & Sécurité",
+      "emoji": "👨‍👩‍👧",
+      "description": "Adapté aux enfants, confort",
+      "suggested_destinations": ["hua_hin", "koh_lanta", "chiang_mai", "koh_samui", "bangkok"]
+    },
+    {
+      "id": "bienetre",
+      "name": "Bien-être & Sérénité",
+      "emoji": "🧘",
+      "description": "Yoga, spa, retraites, slow travel",
+      "suggested_destinations": ["koh_phangan", "chiang_mai", "koh_lanta", "krabi", "hua_hin"]
+    },
+    {
+      "id": "authentique",
+      "name": "Authentique & Hors-piste",
+      "emoji": "🗺️",
+      "description": "Loin des touristes, expériences vraies",
+      "suggested_destinations": ["isan", "chiang_rai", "koh_chang", "khao_sok", "koh_tao"]
+    },
+    {
+      "id": "gastronomie",
+      "name": "Gastronomie & Street food",
+      "emoji": "🍜",
+      "description": "Marchés, cours de cuisine, saveurs",
+      "suggested_destinations": ["bangkok", "chiang_mai", "ayutthaya", "hua_hin", "koh_samui"]
+    }
+  ],
+  "accommodation_styles": [
+    {
+      "id": "budget",
+      "name": "Budget & Auberges",
+      "emoji": "🎒",
+      "description": "Dortoirs, guesthouses locales cosy",
+      "price_display": "10–20€/nuit",
+      "price_calc": 15
+    },
+    {
+      "id": "mix_eco",
+      "name": "Mix Confort & Économies",
+      "emoji": "🌈",
+      "description": "Hôtels 3★ + quelques nuits guesthouses",
+      "price_display": "30–50€/nuit",
+      "price_calc": 40
+    },
+    {
+      "id": "confort",
+      "name": "Confort & Charme",
+      "emoji": "🏨",
+      "description": "Hôtels 3-4★, boutique-hôtels",
+      "price_display": "50–90€/nuit",
+      "price_calc": 65
+    },
+    {
+      "id": "luxe_mix",
+      "name": "Mix Luxe & Confort",
+      "emoji": "✨",
+      "description": "Resorts 5★ sur étapes clés + charme",
+      "price_display": "90–160€/nuit",
+      "price_calc": 120
+    },
+    {
+      "id": "luxe",
+      "name": "Luxe & Resorts",
+      "emoji": "👑",
+      "description": "Resorts 5★, villas privées, spa inclus",
+      "price_display": "160€+/nuit",
+      "price_calc": 200
+    }
+  ],
+  "trip_pace": [
+    {
+      "id": "calme",
+      "name": "Slow travel",
+      "emoji": "🧘",
+      "description": "Peu d'étapes, temps libre, on s'installe",
+      "activity_multiplier": 0.6
+    },
+    {
+      "id": "equilibre",
+      "name": "Équilibré",
+      "emoji": "⚖️",
+      "description": "Découverte sans se précipiter",
+      "activity_multiplier": 1.0
+    },
+    {
+      "id": "decouverte",
+      "name": "Découverte active",
+      "emoji": "🗺️",
+      "description": "Visites, excursions, rencontres",
+      "activity_multiplier": 1.4
+    },
+    {
+      "id": "intense",
+      "name": "Maximum",
+      "emoji": "⚡",
+      "description": "On veut tout voir, on court partout",
+      "activity_multiplier": 1.8
+    }
+  ],
+  "activities": [
+    { "id": "temples", "name": "Temples & Spiritualité", "emoji": "🛕", "daily_cost": 8 },
+    { "id": "plongee", "name": "Plongée & Snorkeling", "emoji": "🤿", "daily_cost": 45 },
+    { "id": "elephants", "name": "Sanctuaires d'éléphants", "emoji": "🐘", "daily_cost": 60 },
+    { "id": "massage", "name": "Massages & Spa", "emoji": "💆", "daily_cost": 12 },
+    { "id": "streetfood", "name": "Street food & Gastro", "emoji": "🍜", "daily_cost": 15 },
+    { "id": "trekking", "name": "Trekking & Nature", "emoji": "🥾", "daily_cost": 25 },
+    { "id": "kayak", "name": "Kayak & Sports nautiques", "emoji": "🛶", "daily_cost": 35 },
+    { "id": "cuisine", "name": "Cours de cuisine thaï", "emoji": "👨‍🍳", "daily_cost": 35 },
+    { "id": "nightlife", "name": "Vie nocturne & Bars", "emoji": "🎉", "daily_cost": 40 },
+    { "id": "shopping", "name": "Shopping & Marchés", "emoji": "🛍️", "daily_cost": 30 },
+    { "id": "yoga", "name": "Yoga & Retraites bien-être", "emoji": "🧘", "daily_cost": 25 },
+    { "id": "muay_thai", "name": "Muay Thaï", "emoji": "🥊", "daily_cost": 20 }
+  ],
+  "flight_estimates": {
+    "europe": { "low": 550, "mid": 750 },
+    "north_america": { "low": 850, "mid": 1100 },
+    "australia": { "low": 600, "mid": 850 },
+    "middle_east": { "low": 300, "mid": 500 },
+    "asia": { "low": 150, "mid": 350 },
+    "default": { "low": 600, "mid": 800 }
+  },
+  "domestic_flight_cost": 55,
+  "domestic_routes": {
+    "warnings": [
+      { "from": "koh_samui", "to": "krabi", "message": "Koh Samui → Krabi représente une journée complète de voyage (ferry + bus ou vol via Bangkok). Je vous conseille d'optimiser cet itinéraire." },
+      { "from": "chiang_mai", "to": "koh_tao", "message": "Chiang Mai → Koh Tao nécessite un vol + ferry. Prévoir une demi-journée de transport." },
+      { "from": "isan", "to": "phuket", "message": "Isan → Phuket : vol obligatoire via Bangkok. Itinéraire à optimiser." }
+    ]
+  }
+}
